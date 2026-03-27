@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="static/img/favicon.png">
+    <link rel="stylesheet" href="static/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+    <title>Fiscallia!</title>
+</head>
+<body>
+    <h1 class="Title">Fiscallia!</h1>
+    <h1 class="Sub-title">Otimizando seu tempo com sabedoria.</h1>
+    <div class="main-content">
+        <div class="media-bar">
+            <ul>
+                <li>
+                    <a href="https://www.instagram.com/lemoosdev" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://medium.com/@olemosdev" target="_blank"><i class="fa-brands fa-medium"></i></a>
+                    <a href="https://github.com/gabelemos" target="_blank"><i class="fa-brands fa-square-github"></i></a>
+                </li>
+            </ul>
+        </div>
+        <!--<div class="tip">
+            <p>Coloque o QR Code na marca abaixo</p>
+        </div>-->
+        <div class="qr-field" id="qr-field">
+            <div class="qr-window">
+                <video id="qr-video" autoplay playsinline></video>
+                <canvas id="qr-canvas" hidden></canvas>
+            </div>
+            <div class="qr-status" id="qr-status">Aguardando leitura...</div>
+            <input type="text" id="qr-result" readonly placeholder="Resultado do QR Code aparecerá aqui" />
+        </div>
+    </div>
+    <div class="buttons-field">
+        <button class="ler-button"><i class="fa-solid fa-qrcode"></i> LER QR CODE </button>
+        <button class="copiar-button"><i class="fa-solid fa-share-nodes"></i> COPIAR CODIGO </button>
+    </div>
+    
+    <footer>
+        Desenvolvido por Gabriel Lemos, 2026.
+    </footer>
+    <script src="static/scripts/main.js"></script>
+</body>
+</html>
